@@ -105,6 +105,7 @@ jobs:
         run: |
           python -m src.ingestion.ingest_to_mysql
           python -m src.validation.validate_staging
+          python -m src.transform.compute_kpis
           python -m src.loading.load_to_postgres
       - name: Verify data actually landed in Postgres
         run: |
