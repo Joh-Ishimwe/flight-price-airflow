@@ -82,3 +82,6 @@ CREATE TABLE IF NOT EXISTS kpi_popular_routes (
     PRIMARY KEY (batch_id, rank),
     FOREIGN KEY (batch_id) REFERENCES load_runs(batch_id)
 );
+
+SHOW TABLES;
+SELECT * FROM load_runs LIMIT 10;

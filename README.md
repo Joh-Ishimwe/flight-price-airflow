@@ -80,7 +80,8 @@ than 5% invalid, it's flagged in `stg_quality_alerts` for a human to check.
 docker compose up -d
 ```
 
-Open `http://localhost:8080` (`admin` / `admin`), find `flight_price_elt_dag`,
+Open `http://localhost:8080` (no login required - local dev runs Airflow's
+simple auth manager with all-admins mode on), find `flight_price_elt_dag`,
 and either wait for its daily run or trigger it manually. Failure emails
 show up at `http://localhost:8025`.
 

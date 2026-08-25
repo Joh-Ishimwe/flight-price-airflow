@@ -83,3 +83,9 @@ CREATE TABLE IF NOT EXISTS stg_quality_alerts (
 
     FOREIGN KEY (batch_id) REFERENCES ingestion_runs(batch_id)
 ) ENGINE=InnoDB;
+
+SHOW TABLES;
+SELECT * FROM ingestion_runs LIMIT 10;
+SELECT * FROM stg_flight_prices LIMIT 10;
+SELECT * FROM stg_validation_results LIMIT 10;
+SELECT * FROM stg_quality_alerts LIMIT 10;
